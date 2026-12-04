@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#e1dfff","error":"#ba1a1a","surface-dim":"#dbdad5","on-secondary-fixed":"#241a00","outline":"#777682","secondary-fixed-dim":"#f5bf00","inverse-primary":"#c1c1ff","primary-fixed-dim":"#c1c1ff","on-secondary-fixed-variant":"#594400","secondary-fixed":"#ffdf94","tertiary-fixed-dim":"#c0c7ce","outline-variant":"#c7c5d2","on-primary-container":"#8d8edb","inverse-on-surface":"#f2f1ec","surface-container-low":"#f5f3ee","on-primary-fixed":"#100d59","on-surface":"#1b1c19","primary":"#0d0957","secondary-container":"#ffc709","on-tertiary-fixed-variant":"#40484d","on-tertiary-container":"#8f969d","surface-bright":"#fbf9f4","on-secondary":"#ffffff","surface":"#fbf9f4","on-error-container":"#93000a","surface-tint":"#56579f","on-tertiary":"#ffffff","on-background":"#1b1c19","surface-container-high":"#eae8e3","surface-container-highest":"#e4e2dd","inverse-surface":"#30312e","surface-container":"#f0eee9","on-error":"#ffffff","on-surface-variant":"#464650","primary-container":"#24246b","tertiary-fixed":"#dce3ea","on-secondary-container":"#6e5400","on-tertiary-fixed":"#151c21","secondary":"#765b00","tertiary-container":"#282f34","background":"#fbf9f4","error-container":"#ffdad6","on-primary-fixed-variant":"#3e3f86","on-primary":"#ffffff","surface-variant":"#e4e2dd","surface-container-lowest":"#ffffff","tertiary":"#131a1f"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xl":"2.5rem","space-lg":"1.5rem",margin:"3.5rem","space-2xl":"4rem","margin-mobile":"1.25rem",gutter:"1.5rem","space-sm":"0.5rem","gutter-mobile":"1rem","space-xs":"0.25rem","space-md":"1rem"},fontFamily:{"headline-md":["Manrope"],"label-md":["Inter"],"title-lg":["Manrope"],"body-md":["Inter"],"headline-lg-mobile":["Manrope"],"title-md":["Manrope"],"body-sm":["Inter"],"label-sm":["Inter"],"headline-sm":["Manrope"],display:["Manrope"],"display-mobile":["Manrope"],"body-lg":["Inter"],"headline-lg":["Manrope"]},fontSize:{"headline-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.06em",fontWeight:"600"}],"title-lg":["18px",{lineHeight:"26px",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"headline-lg-mobile":["30px",{lineHeight:"38px",letterSpacing:"-0.015em",fontWeight:"600"}],"title-md":["16px",{lineHeight:"24px",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"500"}],"headline-sm":["22px",{lineHeight:"30px",fontWeight:"500"}],display:["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"600"}],"display-mobile":["38px",{lineHeight:"46px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"30px",fontWeight:"400"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-primary-container text-surface-bright"><div class="w-full px-gutter lg:px-margin h-10 flex items-center justify-between font-label-sm text-label-sm"><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary-container" style="font-size:16px;">location_on</span><span>Kouba, Alger</span></div><div class="hidden md:flex items-center gap-space-xs"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-error"></span></span><span class="font-label-md text-label-md tracking-wider uppercase text-secondary-fixed">Urgences &amp; Permanence Médicale 24/7 :</span><span class="font-semibold tracking-normal text-surface-bright">+213 (0) 23 78 50 00</span></div></div><div class="flex items-center gap-space-md font-label-md text-label-md"><span class="text-on-primary-container hidden sm:inline">Service Accrédité MSPRH</span><span class="h-3 w-px bg-on-primary-container/30 hidden sm:inline"></span><div class="flex items-center gap-space-xs text-surface-bright"><span class="text-secondary-container font-semibold cursor-pointer">FR</span><span class="text-on-primary-container">/</span><span class="text-surface-bright/70 hover:text-surface-bright cursor-pointer transition-colors">العربية</span></div></div></div></div><div class="bg-surface/90 backdrop-blur-xl"><div class="w-full px-gutter lg:px-margin h-20 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrD8z_BbCkAvLaJ-exbQPsL2Wkfmtui-N_ytCTPQ4HkQTPWieL-YP-AyKG5hgJ4x4VfZzmvVRqFPLZallVnewSxXDOOM8LU98CTbI6oL3fvNrcL3OKwKNaUpbOOZpcfz0t5iIfCzuEnGBhPSNZIeZVQNLYoXtI9lUWgDcXrZWb4dvvk4naKSy-2dXN4JR241cSDcE49HO5kILbZ5NE1JcX5Xh0nCLWG7XkKpk7kEqzDjb_v1pBEptw-i7A"/><div class="flex flex-col"><span class="font-title-lg text-title-lg text-primary tracking-tight font-bold uppercase leading-none">Clinique Nedjma</span><span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase mt-space-xs">Établie en 1982 — Kouba, Alger</span></div></div><nav class="hidden xl:flex items-center gap-space-lg font-label-md text-label-md" data-active-classes="text-primary font-semibold border-b-2 border-secondary-container"><a aria-current="page" class="transition-colors pb-1 text-primary font-semibold border-b-2 border-secondary-container" data-path="notre-histoire" href="#">L'Institution</a><a class="text-on-surface-variant hover:text-on-surface transition-colors pb-1" data-path="poles-medicaux" href="#">Pôles Médicaux &amp; Chirurgie</a><a class="text-on-surface-variant hover:text-on-surface transition-colors pb-1" data-path="equipe-medicale" href="#">Équipe Médicale</a><a class="text-on-surface-variant hover:text-on-surface transition-colors pb-1" data-path="plateau-technique" href="#">Plateau Technique</a><a class="text-on-surface-variant hover:text-on-surface transition-colors pb-1" data-path="informations-patients" href="#">Informations Patients</a><a class="text-on-surface-variant hover:text-on-surface transition-colors pb-1" data-path="contact-et-acces" href="#">Contact &amp; Accès</a></nav><div class="flex items-center gap-space-sm sm:gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm rounded-full bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors" data-path="urgences-247" href="#"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-error"></span></span><span>Urgences 24/7</span></a><a class="flex items-center justify-center px-space-lg py-space-sm rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim transition-colors font-label-md text-label-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] font-semibold" data-path="prendre-rendez-vous" href="#">Prendre Rendez-vous</a></div></div></div></header><main class="w-full pt-[120px] bg-surface min-h-[calc(100vh-120px)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO - EDITORIAL COMPOSITION -->
+<section class="relative w-full bg-surface py-space-xl lg:py-space-2xl overflow-hidden">
+<!-- Subtle architectural orbital lines in background -->
+<div class="absolute inset-0 pointer-events-none opacity-40">
+<svg class="w-full h-full" fill="none" preserveaspectratio="none" viewbox="0 0 1440 900">
+<circle class="text-tertiary-fixed" cx="850" cy="420" r="520" stroke="currentColor" stroke-width="1"></circle>
+<circle class="text-outline-variant" cx="850" cy="420" r="760" stroke="currentColor" stroke-dasharray="4 8" stroke-width="0.75"></circle>
+<path class="text-tertiary-fixed-dim" d="M150,880 C400,720 700,810 1100,560" stroke="currentColor" stroke-width="1"></path>
+</svg>
+</div>
+<div class="w-full px-gutter lg:px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left: Editorial Text Column -->
+<div class="lg:col-span-6 flex flex-col items-start gap-space-lg">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container text-primary font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="uppercase tracking-widest text-primary font-semibold">Clinique Fondée en 1982 • Kouba, Alger</span>
+</div>
+<h1 class="font-display text-display text-primary tracking-tight font-bold">
+            Une Signature de Soin.<br/>
+<span class="italic font-normal font-title-lg text-headline-lg text-primary-container">Depuis 1982 à Kouba.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            Établissement médico-chirurgical de référence à Alger, alliant l'exigence clinique de pointe à une attention profondément humaine et bienveillante. Un héritage de confiance transmis à travers les générations de praticiens et de familles algéroises.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs w-full sm:w-auto">
+<a class="flex items-center justify-center gap-space-xs px-space-xl py-space-md rounded-full bg-secondary-container text-on-secondary-container hover:bg-secondary-fixed-dim font-headline-sm text-title-md transition-all shadow-[0_12px_24px_rgba(251,196,0,0.22)] font-semibold" href="#rendez-vous">
+<span>Prendre Rendez-vous en Ligne</span>
+<span class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+<a class="flex items-center gap-space-xs px-space-lg py-space-md rounded-full bg-surface-container-low text-primary hover:bg-surface-container transition-all font-title-md text-title-md font-semibold" href="tel:+21323785024">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-error"></span>
+</span>
+<span>Permanence Médicale 24/7</span>
+</a>
+</div>
+<!-- Micro Metric Strip -->
+<div class="grid grid-cols-3 gap-space-md pt-space-lg w-full max-w-lg">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">42 ans</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">De pratique continue</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">4 Blocs</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Chirurgicaux stériles</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-primary font-bold">24h / 7j</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Urgences &amp; soins</span>
+</div>
+</div>
+</div>
+<!-- Right: Asymmetric Visual Composition with Crescent Motif -->
+<div class="lg:col-span-6 relative flex justify-center lg:justify-end">
+<div class="relative w-full max-w-lg lg:max-w-none">
+<!-- Crescent Arc Accent Behind Image -->
+<div class="absolute -top-6 -right-6 w-72 h-72 rounded-full bg-gradient-to-tr from-secondary-fixed/40 to-transparent pointer-events-none filter blur-2xl"></div>
+<!-- Main Hero Image Frame with bespoke arched corner -->
+<div class="relative rounded-t-[4rem] rounded-b-xl overflow-hidden shadow-[0_24px_48px_rgba(36,36,107,0.12)] bg-surface-container-lowest">
+<img class="w-full h-[480px] lg:h-[540px] object-cover" data-alt="Intérieur lumineux et serein d'un cabinet de consultation médicale privée haut de gamme à la Clinique Nedjma Kouba avec bureau en bois naturel, fauteuils bleu nuit et vue dégagée sur les hauteurs d'Alger, ambiance chaleureuse et architecture médicale prestigieuse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUFaJwDJgLjdSHJigk2aQtJLdl9h3B-vwPEYaVGbx0ADhcPq3fFtnsW6JLPwVc4gnd9hrnRkDt8TERzSTrXI1XdPIFvdDIZqn63nTPtEN-AuWBNn1eFfkLkwM9G8i8dEFxxj5Bx-yZkSsChhiNhWAoX1heVCEH04TtNZznhraunO-Uf78KfiNaLHew-ZE2tLdD6IXypXoeEncrYCZJUQhZE74v0ZJtCJrXn6-muA"/>
+<!-- Subtle inner ambient overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent pointer-events-none"></div>
+</div>
+<!-- Overlapping Floating Card with Negative Offset -->
+<div class="absolute -bottom-8 -left-4 sm:-left-8 max-w-xs sm:max-w-sm p-space-lg rounded-xl bg-surface-container-lowest shadow-[0_16px_36px_rgba(36,36,107,0.14)] flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center shrink-0 text-secondary">
+<span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-primary font-bold">40+ Ans d'Excellence Médicale</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Au service des familles algéroises, avec rigueur diagnostique et empathie humaine.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: HERITAGE & EXPERIENCE (1982 TO 2024) -->
+<section class="w-full bg-surface-container-low py-space-2xl relative overflow-hidden">
+<div class="w-full px-gutter lg:px-margin">
+<!-- Top Section Header -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mb-space-xl">
+<div class="max-w-2xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Une Histoire de Dévouement</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Quatre Décennies d'Engagement Médical</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Fondée en 1982 sur les hauteurs verdoyantes de Kouba, la Clinique Nedjma a grandi avec Alger, plaçant le confort et la guérison de chaque patient au cœur de sa mission.
+        </p>
+</div>
+<!-- Layered Timeline Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg relative">
+<!-- Milestone 1 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-headline-md text-primary font-bold">1982</span>
+<div class="w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-body-sm">flag</span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold mb-space-xs">Fondation à Kouba</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Création d'un premier pavillon chirurgical moderne dédié à la chirurgie viscérale et aux soins de proximité de haut niveau.
+          </p>
+</div>
+<!-- Milestone 2 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-headline-md text-primary font-bold">1998</span>
+<div class="w-7 h-7 rounded-full bg-primary text-surface-bright flex items-center justify-center">
+<span class="material-symbols-outlined text-body-sm">child_care</span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold mb-space-xs">Pôle Mère-Enfant &amp; Néonatologie</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Inauguration de l'unité obstétrique dédiée, intégrant une prise en charge complète de la grossesse à la naissance assistée.
+          </p>
+</div>
+<!-- Milestone 3 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-headline-md text-primary font-bold">2011</span>
+<div class="w-7 h-7 rounded-full bg-primary text-surface-bright flex items-center justify-center">
+<span class="material-symbols-outlined text-body-sm">biotech</span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold mb-space-xs">Chirurgie Mini-Invasive &amp; Cœlioscopie</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Modernisation totale des blocs opératoires vers les standards de cœlioscopie avancée, réduisant le temps de rétablissement post-opératoire.
+          </p>
+</div>
+<!-- Milestone 4 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-headline-md text-primary font-bold">2024</span>
+<div class="w-7 h-7 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-body-sm">hub</span>
+</div>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold mb-space-xs">Digitalisation &amp; Monitorage Continu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Parcours patient digitalisé, télésurveillance et réanimation post-opératoire connectée pour un niveau de sécurité chirurgicale sans compromis.
+          </p>
+</div>
+</div>
+<!-- Institutional Quote Block -->
+<div class="mt-space-xl p-space-xl rounded-2xl bg-primary-container text-surface-bright flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex items-center gap-space-md">
+<span class="material-symbols-outlined text-display text-secondary-container shrink-0">format_quote</span>
+<p class="font-headline-sm text-headline-sm italic text-surface-bright">
+            « Soigner est une vocation de rigueur ; accompagner est un devoir d'humanité. »
+          </p>
+</div>
+<div class="text-right shrink-0">
+<span class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider block">Charte Fondatrice 1982</span>
+<span class="font-body-sm text-body-sm text-surface-variant/80">Clinique Médico-Chirurgicale Nedjma</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: SPECIALTY MOSAIC (ASYMMETRIC EDITORIAL) -->
+<section class="w-full bg-surface py-space-2xl" id="poles-medicaux">
+<div class="w-full px-gutter lg:px-margin">
+<div class="max-w-2xl mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Pôles d'Excellence Médicale</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Une Prise en Charge Complète et Coordonnée</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Nos praticiens spécialistes et équipes soignantes collaborent quotidiennement autour de protocoles thérapeutiques rigoureux.
+        </p>
+</div>
+<!-- Asymmetric Bento-like Mosaic -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-md">
+<!-- Large Card: Chirurgie Générale & Cœlioscopie (Span 7) -->
+<div class="lg:col-span-7 p-space-xl rounded-2xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors group">
+<div class="flex items-start justify-between gap-space-md mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-primary text-surface-bright flex items-center justify-center">
+<span class="material-symbols-outlined text-headline-sm">medical_services</span>
+</div>
+<span class="px-space-md py-1 rounded-full bg-secondary-container/20 text-on-secondary-container font-label-sm text-label-sm font-semibold uppercase tracking-wider">
+              Pôle Majeur
+            </span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs group-hover:text-primary-container transition-colors">
+              Chirurgie Générale &amp; Cœlioscopie Mini-Invasive
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mb-space-md">
+              Prise en charge pointue des pathologies viscérales, digestives, biliaires et pariétales (hernies, éventrations) par vidéochirurgie haute définition garantissant une récupération rapide et un confort optimal.
+            </p>
+<div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-primary">
+<span class="px-space-sm py-1 rounded bg-surface-container-lowest">Chirurgie digestive</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-lowest">Laparoscopie</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-lowest">Chirurgie ambulatoire</span>
+</div>
+</div>
+</div>
+<!-- Card: Gynécologie & Maternité (Span 5) -->
+<div class="lg:col-span-5 p-space-xl rounded-2xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors group">
+<div class="flex items-start justify-between gap-space-md mb-space-lg">
+<div class="w-12 h-12 rounded-xl bg-primary text-surface-bright flex items-center justify-center">
+<span class="material-symbols-outlined text-headline-sm">pregnant_woman</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider">Maternité 24/7</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary font-bold mb-space-xs">
+              Gynécologie, Obstétrique &amp; Maternité
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              Accompagnement attentif de la future maman dès la conception. Échographies morphologiques, préparation à l'accouchement et salles de naissance chaleureuses et sécurisées.
+            </p>
+<div class="flex flex-wrap gap-space-xs font-label-sm text-label-sm text-primary">
+<span class="px-space-sm py-1 rounded bg-surface-container-lowest">Accouchements</span>
+<span class="px-space-sm py-1 rounded bg-surface-container-lowest">Suivi Prénatal</span>
+</div>
+</div>
+</div>
+<!-- Card: Néonatologie & Pédiatrie (Span 4) -->
+<div class="lg:col-span-4 p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md">
+<span class="material-symbols-outlined text-title-lg">child_friendly</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-1">Néonatologie &amp; Pédiatrie</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Unité dédiée aux soins intensifs et couveuses néonatales pour nouveau-nés prématurés ou nécessitant un suivi vigilant.
+            </p>
+</div>
+</div>
+<!-- Card: Orthopédie & Traumatologie (Span 4) -->
+<div class="lg:col-span-4 p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md">
+<span class="material-symbols-outlined text-title-lg">personal_injury</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-1">Orthopédie &amp; Traumatologie</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Chirurgie ostéo-articulaire, prothèses de hanche et du genou, et permanence traumatologique d'urgence disponible sans interruption.
+            </p>
+</div>
+</div>
+<!-- Card: Médecine Interne & Gastro-Entérologie (Span 4) -->
+<div class="lg:col-span-4 p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-space-md">
+<span class="material-symbols-outlined text-title-lg">vital_signs</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary font-bold mb-1">Médecine Interne &amp; Gastro</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Diagnostics différentiels approfondis, prise en charge des maladies chroniques et explorations endoscopiques complètes.
+            </p>
+</div>
+</div>
+<!-- 3 Supplementary Services Pill Columns (Span 12) -->
+<div class="lg:col-span-12 grid grid-cols-1 sm:grid-cols-3 gap-space-md mt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-headline-sm">radiology</span>
+<div>
+<span class="font-title-md text-title-md text-primary font-semibold block">Imagerie &amp; Échographie</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Radio numérisée et doppler de haute définition</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-headline-sm">science</span>
+<div>
+<span class="font-title-md text-title-md text-primary font-semibold block">Laboratoire d'Analyses 24/7</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Résultats d'urgence immédiats sur place</span>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center gap-space-md">
+<span class="material-symbols-outlined text-primary text-headline-sm">home_health</span>
+<div>
+<span class="font-title-md text-title-md text-primary font-semibold block">Suivi Ambulatoire</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Accompagnement et soins post-chirurgie</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: HUMAN-CENTERED PATIENT CARE -->
+<section class="w-full bg-surface-container-low py-space-2xl">
+<div class="w-full px-gutter lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left: Editorial Photo Presentation (Doctor with Patient in Warm Light) -->
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-xl bg-surface-container-lowest">
+<img class="w-full h-[460px] object-cover" data-alt="Médecin spécialiste bienveillant de la Clinique Nedjma à Alger en consultation avec une patiente âgée portant un foulard vert dans un bureau médical chaleureux et lumineux avec fenêtres en arche et vue sur Alger, écoute empathique et sérénité clinique" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWNs-vUoCMSBwSdAlhuN2gfrILxJUw462415S6KJ_PYFhMFi5wk4_5fVkkasN4ZCoj8dNHPh66mNNK0nsoABRX5u1i9GWlMjYsAEE5vG1D8w0XFQ71kzA-E0KTGOjin7OurUNeCVo3EJvpCPYIZtdlJrnraPMRCo7LcdT6YIlRDXs-nd7EgOjUW_-ajj1UJiI6ZQV2O2bdQqwEaVSD3oIS1jQkBBNHWX920c1Org"/>
+<!-- Soft decorative badge -->
+<div class="absolute top-4 left-4 px-space-md py-1 rounded-full bg-surface-bright/90 backdrop-blur text-primary font-label-sm text-label-sm font-semibold">
+              Relation Médecin-Patient Privilégiée
+            </div>
+</div>
+</div>
+<!-- Right: Human-Centered Content -->
+<div class="lg:col-span-6 flex flex-col gap-space-md">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">L'Écoute et la Bienveillance</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">
+            La Médecine à Hauteur d'Homme
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            À la Clinique Nedjma, nous savons qu'un acte chirurgical ou une hospitalisation représente un moment de vulnérabilité. Notre philosophie repose sur un accueil digne, des explications claires et un respect scrupuleux de l'intimité de chaque famille.
+          </p>
+<div class="flex flex-col gap-space-md pt-space-xs">
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 text-on-secondary-container flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-title-md">forum</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary font-semibold">Dialogue Éclairé &amp; Écoute Continue</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Le praticien prend le temps d'exposer clairement le protocole, les alternatives et chaque étape de l'intervention sans jargon intimidant.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 text-on-secondary-container flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-title-md">family_restroom</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary font-semibold">Place Fondamentale de la Famille</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Espaces de détente adaptés, horaires d'accompagnement élargis et chambres privées aménagées pour le confort des proches accompagnateurs.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-full bg-secondary-container/20 text-on-secondary-container flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-title-md">shield</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary font-semibold">Confidentialité &amp; Déontologie Stricte</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Respect rigoureux du secret médical, dossiers numérisés sécurisés et prise en charge individualisée dans un environnement serein.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: MEDICAL FACULTY (L'EXCELLENCE COLLÉGIALE) -->
+<section class="w-full bg-surface py-space-2xl" id="equipe-medicale">
+<div class="w-full px-gutter lg:px-margin">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-md mb-space-xl">
+<div class="max-w-2xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Corps Médical Permanent &amp; Associé</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">L'Excellence Collégiale</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Praticiens hospitalo-universitaires, chirurgiens chevronnés et soignants dévoués réunis autour de Réunions de Concertation Pluridisciplinaire (RCP) hebdomadaires.
+        </p>
+</div>
+<!-- Medical Staff Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Doctor Card 1 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-16 h-16 rounded-full bg-primary-container text-surface-bright flex items-center justify-center font-headline-sm text-headline-sm font-bold mb-space-md">
+              Dr. B
+            </div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider block">Chirurgie Générale &amp; Cœlioscopie</span>
+<h3 class="font-title-lg text-title-lg text-primary font-bold mt-1">Pr. Mohamed B.</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Ancien Chef de Clinique, plus de 25 ans d'expérience en chirurgie laparoscopique et oncologie digestive.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-tertiary-fixed/30 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Consultations : Lun &amp; Mer</span>
+<span class="text-primary font-semibold">Sur Rdv</span>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-16 h-16 rounded-full bg-primary-container text-surface-bright flex items-center justify-center font-headline-sm text-headline-sm font-bold mb-space-md">
+              Dr. K
+            </div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider block">Gynécologie-Obstétrique</span>
+<h3 class="font-title-lg text-title-lg text-primary font-bold mt-1">Dr. Leila K.</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Spécialiste du suivi obstétrical à haut risque, chirurgie pelvienne réparatrice et échographie morphologique.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-tertiary-fixed/30 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Consultations : Mar &amp; Jeu</span>
+<span class="text-primary font-semibold">Sur Rdv</span>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-16 h-16 rounded-full bg-primary-container text-surface-bright flex items-center justify-center font-headline-sm text-headline-sm font-bold mb-space-md">
+              Dr. Z
+            </div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider block">Anesthésie &amp; Réanimation</span>
+<h3 class="font-title-lg text-title-lg text-primary font-bold mt-1">Dr. Tarik Z.</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Responsable de l'Unité de Réanimation et de Soins Intensifs post-opératoires. Protocoles analgésiques modernes.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-tertiary-fixed/30 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Permanence : 24h/24</span>
+<span class="text-primary font-semibold">Garde</span>
+</div>
+</div>
+<!-- Doctor Card 4 -->
+<div class="p-space-lg rounded-2xl bg-surface-container-low flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="w-16 h-16 rounded-full bg-primary-container text-surface-bright flex items-center justify-center font-headline-sm text-headline-sm font-bold mb-space-md">
+              Dr. M
+            </div>
+<span class="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider block">Orthopédie &amp; Traumatologie</span>
+<h3 class="font-title-lg text-title-lg text-primary font-bold mt-1">Dr. Farid M.</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Expertise arthroscopique, traumatologie des membres et arthroplastie complète genou/hanche.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-tertiary-fixed/30 flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Consultations : Sam &amp; Dim</span>
+<span class="text-primary font-semibold">Sur Rdv</span>
+</div>
+</div>
+</div>
+<!-- Institutional Assurance Ribbon -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container flex flex-wrap items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary font-semibold">verified</span>
+<span>Praticiens inscrits au Conseil National de l'Ordre des Médecins d'Algérie</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary">groups</span>
+<span>Équipe paramédicale diplômée d'État formée aux urgences et à la réanimation</span>
+</div>
+<a class="text-primary font-semibold hover:underline" href="#rendez-vous">
+          Consulter l'ensemble de l'annuaire médical →
+        </a>
+</div>
+</div>
+</section>
+<!-- SECTION 6: ARCHITECTURAL INFRASTRUCTURE & TECHNICAL PLATEAU -->
+<section class="w-full bg-surface-container-low py-space-2xl" id="plateau-technique">
+<div class="w-full px-gutter lg:px-margin">
+<div class="max-w-2xl mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Le Plateau Technique</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Rigueur Aseptique &amp; Technologies de Précision</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Un environnement opératoire et d'hospitalisation conçu selon les standards hospitaliers contemporains les plus stricts pour éliminer tout risque nosocomial.
+        </p>
+</div>
+<!-- Two-Panel Architectural Showcase -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-xl items-stretch">
+<!-- Surgical Theater Showcase -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<div class="relative h-72 sm:h-80 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Bloc opératoire ultra-moderne aseptique de pointe avec éclairage scialytique chirurgical bleu et blanc, équipement de pointe cœlioscopie robotique et chirurgicale, Clinique Nedjma à Alger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjpk1rzCYBHfwVsAivmdgWNX9mzjtVgCCV_q_ju0WwBb-iaoUdo_OB8fWm5OilVSERLD5Q89wSkJQG7SRK7z3fu6evzdMkKPsGerhFomrJN_TnDvWASCmReFQA_nJAU0vIIaRuQrK_GB9FQLi76K3W2dhE6OxlhNOemztUjFLrwpp6K1DpQXDT69Zu2g6VJfnQQ0Rv9LZpSVsJ7UopUGsZHwXDy8GQyW-4R_Lmgg"/>
+<div class="absolute bottom-4 left-4 px-space-md py-1 rounded-full bg-primary/90 text-surface-bright font-label-sm text-label-sm font-semibold">
+              4 Salles d'Opération Stériles
+            </div>
+</div>
+<div class="p-space-xl flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs">Blocs Opératoires à Flux Laminaire</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Traitement d'air à surpression contrôlée, filtration absolue HEPA et stérilisation centralisée en autoclave de classe B garantissant une asepsie totale pour les interventions majeures.
+              </p>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-lg mt-space-md border-t border-tertiary-fixed/30 font-body-sm text-body-sm">
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">100%</span>
+<span class="text-on-surface-variant">Air filtré continuellement</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">ISO 5/7</span>
+<span class="text-on-surface-variant">Conformité salles blanches</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Maternité & Confort Privatif Showcase -->
+<div class="flex flex-col rounded-2xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<div class="relative h-72 sm:h-80 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Chambre de maternité privée élégante et lumineuse avec berceau néonatal transparent, grand fauteuil douillet, rideaux bleu nuit et baie vitrée avec vue sur jardin luxuriant à la Clinique Nedjma Kouba" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_NeOwuUVdD34PIZUrOMl1EOCJEgc-N5tIcpOsr0hKRa5ux-tj8gywy2ECRDSZIiF7Pe9aMpZkaQCuOJkDlhyZ0UmPXs0IC3SR5-fDU2J_-PKdNvIe29xBe992QGeHHrlg2foIwWBNLwuxNkkDvxnElMUePykgN1FNBS2MesyPEHWdlLgxVQDsohI-zM5eNS2kF25Dckfib7dPtz3J-LUIzZ4P5mE0mgExkfTbxw"/>
+<div class="absolute bottom-4 left-4 px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+              Hospitalisation &amp; Suites Maternité
+            </div>
+</div>
+<div class="p-space-xl flex flex-col justify-between flex-grow">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold mb-space-xs">Suites Individuelles &amp; Maternité Apaisante</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Chambres privées avec lit médicalisé haut de gamme, salle de bain individuelle, couchage accompagnateur et surveillance hémodynamique discrètement intégrée pour une convalescence sereine.
+              </p>
+</div>
+<div class="grid grid-cols-2 gap-space-md pt-space-lg mt-space-md border-t border-tertiary-fixed/30 font-body-sm text-body-sm">
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">Suites VIP</span>
+<span class="text-on-surface-variant">Salon privé &amp; accompagnant</span>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">24h / 24</span>
+<span class="text-on-surface-variant">Assistance infirmière directe</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 7: PATIENT JOURNEY (PRÉPARER VOTRE SÉJOUR) -->
+<section class="w-full bg-surface py-space-2xl" id="informations-patients">
+<div class="w-full px-gutter lg:px-margin">
+<div class="max-w-2xl mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Guide d'Admission</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Préparer Votre Séjour en Toute Sérénité</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Chaque étape de votre venue est orchestrée pour éliminer les incertitudes administratives et vous permettre de vous consacrer pleinement à votre santé.
+        </p>
+</div>
+<!-- Step by Step Editorial Path -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm relative">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">01</span>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold">Avant Votre Admission</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Consultation pré-anesthésique obligatoire (minimum 48h avant l'acte), bilans biologiques prescrits et préparation du dossier de prise en charge conventionnée.
+          </p>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm relative">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">02</span>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold">Le Jour de l'Intervention</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Accueil personnalisé au bureau des admissions à l'heure convenue, respect strict du jeûne, installation dans votre chambre et préparation par l'équipe soignante.
+          </p>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm relative">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">03</span>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold">Pendant Votre Séjour</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Surveillance médicale continue, gestion proactive de la douleur par nos anesthésistes, repas diététiques adaptés prescrits par nos nutritionnistes.
+          </p>
+</div>
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-sm relative">
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">04</span>
+<h3 class="font-title-lg text-title-lg text-primary font-semibold">Sortie &amp; Convalescence</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Remise de l'ordonnance de sortie, du compte-rendu opératoire, des consignes de soins et fixation du rendez-vous de contrôle post-opératoire avec le chirurgien.
+          </p>
+</div>
+</div>
+<!-- Essential Documents Accordion-like Info Box -->
+<div class="mt-space-xl p-space-xl rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col lg:flex-row items-center justify-between gap-space-lg">
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-headline-lg text-primary shrink-0">badge</span>
+<div>
+<h4 class="font-title-lg text-title-lg text-primary font-bold">Documents Requis le Jour de l'Admission</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Pièce d'identité nationale ou passeport en cours de validité • Carte Chifa ou attestation de prise en charge mutualiste/conventionnée • Bilans radiologiques et sanguins récents • Carnet de santé pour les enfants.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-md shrink-0">
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase block">Horaires de Visite</span>
+<span class="font-title-md text-title-md text-primary font-bold">13h00 — 16h00 &amp; 18h00 — 20h00</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 8: PATIENT VOICES & TRUST (TÉMOIGNAGES) -->
+<section class="w-full bg-surface-container-low py-space-2xl">
+<div class="w-full px-gutter lg:px-margin">
+<div class="max-w-2xl mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-secondary font-semibold uppercase tracking-widest">Témoignages &amp; Confiance</span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">Quarante Années dans le Cœur des Familles</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Review 1 -->
+<div class="p-space-xl rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary-container mb-space-md">
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              « Une prise en charge chirurgicale remarquable, de l'accueil jusqu'au suivi post-opératoire. Une équipe qui sait écouter et rassurer dans les moments d'inquiétude. »
+            </p>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">Famille B.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Alger Centre • Chirurgie Cœlioscopique</span>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="p-space-xl rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary-container mb-space-md">
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              « La naissance de nos deux enfants s'est déroulée dans la plus grande sérénité. Une maternité chaleureuse, des sages-femmes d'une dévotion rare et un calme absolu. »
+            </p>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">Amina M.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kouba • Maternité &amp; Néonatologie</span>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="p-space-xl rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-secondary-container mb-space-md">
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic mb-space-lg">
+              « Disponibilité immédiate en urgence en pleine nuit. Un professionnalisme exemplaire et une propreté irréprochable qui font honneur à la médecine privée en Algérie. »
+            </p>
+</div>
+<div>
+<span class="font-title-md text-title-md text-primary font-bold block">Karim T.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bir Mourad Raïs • Traumatologie d'Urgence</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 9: ACTION & APPOINTMENT / CONTACT -->
+<section class="w-full bg-surface py-space-2xl" id="rendez-vous">
+<div class="w-full px-gutter lg:px-margin">
+<div class="rounded-3xl bg-primary-container text-surface-bright overflow-hidden shadow-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+<!-- Booking Details Left -->
+<div class="lg:col-span-7 p-space-xl lg:p-space-2xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface/10 text-secondary-fixed font-label-sm text-label-sm w-fit">
+<span>Admissions &amp; Consultations</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-surface-bright font-bold tracking-tight">
+                Prendre Rendez-vous avec l'un de nos Spécialistes
+              </h2>
+<p class="font-body-md text-body-md text-surface-variant/90 max-w-lg">
+                Notre secrétariat médical vous oriente vers le chirurgien ou médecin référent adapté à votre situation. Accueil sans interruption pour les urgences médicales.
+              </p>
+<!-- Interactive Fast Callouts -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-md">
+<div class="p-space-md rounded-xl bg-surface/5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase">Secrétariat &amp; Rendez-Vous</span>
+<a class="font-title-lg text-title-lg text-surface-bright font-bold hover:text-secondary-fixed transition-colors" href="tel:+21323785000">
+                    +213 (0) 23 78 50 00
+                  </a>
+<span class="font-body-sm text-body-sm text-surface-variant/70">Du samedi au jeudi : 8h — 19h</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface/5 flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-error uppercase font-bold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+                    Urgences 24h / 24
+                  </span>
+<a class="font-title-lg text-title-lg text-surface-bright font-bold hover:text-secondary-fixed transition-colors" href="tel:+21323785024">
+                    +213 (0) 23 78 50 24
+                  </a>
+<span class="font-body-sm text-body-sm text-surface-variant/70">Prise en charge immédiate</span>
+</div>
+</div>
+</div>
+<!-- Online Booking Form Snippet -->
+<form class="mt-space-xl grid grid-cols-1 sm:grid-cols-2 gap-space-md" onsubmit="event.preventDefault(); alert('Votre demande de consultation a été transmise au secrétariat de la Clinique Nedjma. Nous vous contacterons dans l\'heure.');">
+<div>
+<label class="block font-label-md text-label-md text-surface-variant/90 mb-1">Nom complet du patient</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-sm text-body-sm focus:outline-none" placeholder="Ex. Rachid Benali" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-surface-variant/90 mb-1">Numéro de téléphone</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-sm text-body-sm focus:outline-none" placeholder="05XX XX XX XX" required="" type="tel"/>
+</div>
+<div class="sm:col-span-2">
+<label class="block font-label-md text-label-md text-surface-variant/90 mb-1">Spécialité demandée</label>
+<select class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-sm text-body-sm focus:outline-none">
+<option>Chirurgie Générale &amp; Cœlioscopie</option>
+<option>Gynécologie Obstétrique &amp; Maternité</option>
+<option>Orthopédie &amp; Traumatologie</option>
+<option>Pédiatrie &amp; Néonatologie</option>
+<option>Médecine Interne &amp; Gastro-Entérologie</option>
+<option>Radiologie / Bilan Général</option>
+</select>
+</div>
+<div class="sm:col-span-2 pt-space-xs">
+<button class="w-full sm:w-auto px-space-xl py-space-md rounded-full bg-secondary-container text-on-secondary-container font-title-md text-title-md font-semibold hover:bg-secondary-fixed-dim transition-colors shadow-md" type="submit">
+                  Confirmer la demande de consultation
+                </button>
+</div>
+</form>
+</div>
+<!-- Location Map Right (Static Location API) -->
+<div class="lg:col-span-5 relative min-h-[380px] lg:min-h-full">
+<div class="w-full h-full bg-cover bg-center" data-location="14 Rue des Frères Bouadou, Kouba, Alger, Algérie" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLiTmzwMcqCcXcJDd0nxeokLOFVT6M488YilAZeW9hUauI98L-vkx1OWlSGIH-Eifp5RTx3SAEzIlO-7fHimCNU3CJ-tVhI8J0LotKWjF2_FBXEbh7f8MU-zLIAUidJM20Fgx_TUMO7J-8WU4d2Nzsq5Wkdapn774RW_UGgAQtt9zwv8SjCpjmvmdItouqkt0UCBG1rRTvTgWv5kDVN84_bC-N8cgRcilqpIOP6A')"></div>
+<!-- Address Overlay Tag -->
+<div class="absolute bottom-6 left-6 right-6 p-space-md rounded-xl bg-primary/95 backdrop-blur text-surface-bright flex flex-col gap-1 shadow-lg">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider font-semibold">Localisation Privilégiée</span>
+<p class="font-body-sm text-body-sm">14 Rue des Frères Bouadou, Kouba 16050, Alger</p>
+<span class="font-label-sm text-label-sm text-surface-variant/70">Accès rapide via Rocade Sud &amp; Parking réservé aux patients</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-primary-container text-surface-bright pt-space-2xl pb-space-xl"><div class="w-full px-gutter lg:px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl pb-space-2xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex flex-col"><span class="font-title-lg text-title-lg text-surface-bright font-bold uppercase tracking-tight">Clinique Nedjma</span><span class="font-label-md text-label-md text-secondary-fixed tracking-wider uppercase">Une Signature de Soin depuis plus de 40 ans</span></div><p class="font-body-sm text-body-sm text-surface-variant/80 max-w-sm">Pavillon médico-chirurgical multidisciplinaire de référence fondé en 1982 à Kouba. Prise en charge d'excellence, bloc opératoire aseptique de dernière génération et unité continue d'hospitalisation privée.</p><div class="flex items-center gap-space-sm pt-space-sm"><span class="material-symbols-outlined text-secondary-container" style="font-size:20px;">verified</span><span class="font-label-sm text-label-sm text-surface-bright/90">Agrément Ministère de la Santé de la Population et de la Réforme Hospitalière (MSPRH)</span></div></div><div class="lg:col-span-3 flex flex-col gap-space-md"><span class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider font-semibold">Départements Chirurgie</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-surface-variant/80"><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Chirurgie Générale &amp; Cœlioscopie</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Gynécologie Obstétrique &amp; Maternité</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Orthopédie &amp; Traumatologie</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Chirurgie Pédiatrique</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Urologie Interventionnelle</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="poles-medicaux" href="#">Ophtalmologie &amp; Laser</a></li></ul></div><div class="lg:col-span-2 flex flex-col gap-space-md"><span class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider font-semibold">Services Cliniques</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-surface-variant/80"><li><a class="hover:text-surface-bright transition-colors" data-path="urgences-247" href="#">Urgences Médicales 24/7</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="plateau-technique" href="#">Imagerie Médicale &amp; Scanner</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="plateau-technique" href="#">Laboratoire d'Analyses</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="informations-patients" href="#">Hospitalisation &amp; Suites</a></li><li><a class="hover:text-surface-bright transition-colors" data-path="prendre-rendez-vous" href="#">Consultations Spécialisées</a></li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-md"><span class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider font-semibold">Permanence &amp; Accès</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-surface-variant/80"><div><strong class="text-surface-bright">Adresse :</strong> 14 Rue des Frères Bouadou, Kouba, Alger 16050, Algérie</div><div><strong class="text-surface-bright">Tél Standard :</strong> +213 (0) 23 78 50 00 / 01</div><div><strong class="text-surface-bright">Urgences Direct :</strong> +213 (0) 23 78 50 24</div><div><strong class="text-surface-bright">Courriel :</strong> admissions@clinique-nedjma.dz</div></div><div class="p-space-md rounded-lg bg-surface/5 flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-secondary-fixed uppercase">Accès Ambulancier Dédié</span><span class="font-body-sm text-body-sm text-surface-variant/90">Rampe sud sécurisée avec sas de réanimation direct 24h/24.</span></div></div></div><div class="pt-space-xl flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-surface-variant/60"><div class="flex items-center gap-space-xs"><span>© 1982–2024 Clinique Nedjma. Tous droits réservés. Établissement de Santé Privé Agréé.</span></div><div class="flex items-center gap-space-lg"><a class="hover:text-surface-bright transition-colors" data-path="mentions-legales" href="#">Mentions Légales &amp; Déontologie</a><a class="hover:text-surface-bright transition-colors" data-path="charte-patient" href="#">Charte du Patient Hospitalisé</a><a class="hover:text-surface-bright transition-colors" data-path="contact-et-acces" href="#">Plan d'Accès Kouba</a></div></div></div></footer></body></html>

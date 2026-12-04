@@ -1,0 +1,1347 @@
+:root {
+  /* Brand Palette - Nedjma Star Orbit */
+  --navy-primary: #1E2260;           /* Authentic Deep Institutional Navy */
+  --navy-deep: #101338;              /* Abyssal Navy */
+  --navy-card: #161B4E;              /* Elevated Navy Surface */
+  --navy-border: rgba(30, 34, 96, 0.15);
+  
+  --gold-accent: #FBB900;            /* Original Star Gold */
+  --gold-restrained: #D4AF37;        /* Refined Satin Gold */
+  --gold-bright: #FFD13B;            /* Radiant Celestial Gold */
+  --gold-glow: rgba(251, 185, 0, 0.45);
+  --gold-line: rgba(212, 175, 55, 0.4);
+  
+  --ivory-bg: #FAF7F2;               /* Warm Travertine / Alabaster Base */
+  --ivory-warm: #F4EFE6;             /* Warm Stone Surface */
+  --ivory-surface: #FFFFFF;
+  --ivory-border: rgba(30, 34, 96, 0.1);
+  
+  --text-dark: #1E2260;
+  --text-muted: #5C6479;
+  --text-light: #FAF7F2;
+  --text-light-muted: rgba(250, 247, 242, 0.78);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: 'Amiri', 'Tajawal', serif;
+
+  --transition-smooth: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ivory-bg);
+  color: var(--text-dark);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   REVIEW CONTROLLER (Star Orbit Switcher Bar)
+   ========================================================================== */
+.review-controller {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #0E1236;
+  color: #FAF7F2;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  padding: 0.75rem 2rem;
+  backdrop-filter: blur(10px);
+}
+
+.review-controller-inner {
+  max-width: 1540px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.review-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.review-badge {
+  background: rgba(212, 175, 55, 0.18);
+  border: 1px solid var(--gold-accent);
+  color: var(--gold-bright);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.7rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.review-title {
+  font-size: 0.85rem;
+  color: #FAF7F2;
+  font-weight: 500;
+}
+
+.review-title strong {
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.variation-tabs {
+  display: inline-flex;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.tab-btn {
+  background: transparent;
+  border: none;
+  color: rgba(250, 247, 242, 0.75);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.45rem 1.15rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tab-btn:hover {
+  color: #FAF7F2;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tab-btn.is-active {
+  background: var(--navy-primary);
+  color: #FAF7F2;
+  border: 1px solid var(--gold-accent);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.tab-btn .tab-badge {
+  color: var(--gold-accent);
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   PRIMARY BRAND HEADER (Intact Original Logo)
+   ========================================================================== */
+.site-header {
+  background-color: var(--ivory-bg);
+  border-bottom: 1px solid rgba(30, 34, 96, 0.1);
+  padding: 0.95rem 2.5rem;
+  position: relative;
+  z-index: 500;
+}
+
+.header-container {
+  max-width: 1540px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  text-decoration: none;
+}
+
+.brand-logo-img {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.brand-typography {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-family: var(--font-sans);
+  font-size: 1.18rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--navy-primary);
+  text-transform: uppercase;
+}
+
+.brand-subtitle {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--navy-primary);
+  border: 1px solid rgba(30, 34, 96, 0.2);
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  background: rgba(30, 34, 96, 0.03);
+}
+
+.nav-divider {
+  width: 1px;
+  height: 22px;
+  background-color: rgba(30, 34, 96, 0.15);
+}
+
+.nav-direct-line {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  text-decoration: none;
+}
+
+.nav-contact-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.nav-contact-number {
+  font-family: var(--font-sans);
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+  letter-spacing: 0.02em;
+}
+
+/* ==========================================================================
+   HERO STAGE & VARIATIONS WRAPPER
+   ========================================================================== */
+.hero-stage {
+  position: relative;
+  min-height: calc(100vh - 124px);
+  overflow: hidden;
+}
+
+.hero-variation {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  min-height: calc(100vh - 124px);
+}
+
+.hero-variation.is-active {
+  display: block;
+  opacity: 1;
+}
+
+/* Shared Buttons & Visual Anchors */
+.btn-gold-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background-color: var(--gold-accent);
+  color: var(--navy-primary);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 0.85rem 1.6rem;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  transition: var(--transition-smooth);
+  box-shadow: 0 4px 15px rgba(251, 185, 0, 0.3);
+}
+
+.btn-gold-action:hover {
+  background-color: var(--gold-bright);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(251, 185, 0, 0.45);
+}
+
+.btn-navy-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--navy-primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.85rem 1.4rem;
+  border-radius: 6px;
+  border: 1px solid rgba(30, 34, 96, 0.25);
+  transition: var(--transition-smooth);
+}
+
+.btn-navy-outline:hover {
+  background: rgba(30, 34, 96, 0.05);
+  border-color: var(--navy-primary);
+}
+
+.btn-white-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #FAF7F2;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.85rem 1.4rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: var(--transition-smooth);
+}
+
+.btn-white-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #FAF7F2;
+}
+
+/* ==========================================================================
+   VARIATION 01: « L’ORBITE MONUMENTALE » (Celestial Arc & Star Progression)
+   ========================================================================== */
+.var-orbit-1-wrapper {
+  background-color: var(--ivory-bg);
+  min-height: calc(100vh - 124px);
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left Editorial Domain */
+.orbit1-left-domain {
+  padding: 3.5rem 3.5rem 2.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  z-index: 5;
+}
+
+.orbit1-meta-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--gold-restrained);
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.orbit1-title-monumental {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 4.4vw, 5rem);
+  line-height: 0.98;
+  font-weight: 500;
+  color: var(--navy-primary);
+  letter-spacing: -0.015em;
+  margin-bottom: 1.75rem;
+}
+
+.orbit1-title-monumental em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--navy-primary);
+}
+
+.orbit1-arabic-flourish {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  font-size: 1.25rem;
+  color: var(--gold-restrained);
+  margin-bottom: 1.75rem;
+  line-height: 1.6;
+}
+
+.orbit1-lead-text {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin-bottom: 2rem;
+}
+
+.orbit1-actions-cluster {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+/* Bottom Dense Pillar Rail */
+.orbit1-pillars-rail {
+  border-top: 1px solid rgba(30, 34, 96, 0.12);
+  padding-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.orbit1-pillar-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.orbit1-pillar-num {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--gold-accent);
+  letter-spacing: 0.1em;
+}
+
+.orbit1-pillar-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--navy-primary);
+}
+
+/* Right Visual Domain with Crescent & Star Orbit */
+.orbit1-right-domain {
+  position: relative;
+  background-color: var(--navy-primary);
+  overflow: hidden;
+}
+
+.orbit1-photo-backdrop {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  object-position: 50% 30%;
+  filter: saturate(1.05) contrast(1.04);
+}
+
+/* Deep Institutional Navy Atmospheric Scrim */
+.orbit1-navy-scrim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(30, 34, 96, 0.85) 0%, rgba(16, 19, 56, 0.4) 60%, rgba(30, 34, 96, 0.9) 100%);
+  pointer-events: none;
+}
+
+/* The Curved Orbital Trajectory System (SVG overlay) */
+.orbit1-orbital-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Overlay Floating Card in Visual Domain */
+.orbit1-floating-monolith {
+  position: absolute;
+  bottom: 3.5rem;
+  right: 3.5rem;
+  width: 380px;
+  background: rgba(16, 19, 56, 0.92);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 1.85rem 2rem;
+  color: #FAF7F2;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(12px);
+  z-index: 15;
+}
+
+.orbit1-card-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: var(--gold-accent);
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.orbit1-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin-bottom: 0.6rem;
+  color: #FAF7F2;
+}
+
+.orbit1-card-desc {
+  font-size: 0.88rem;
+  color: rgba(250, 247, 242, 0.82);
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
+}
+
+.orbit1-card-emergency {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 1rem;
+}
+
+.orbit1-card-phone {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--gold-bright);
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   VARIATION 02: « L’ÉCLIPSE & LA CONSTELLATION » (Refined Architectural Crescent)
+   ========================================================================== */
+.var-orbit-2-wrapper {
+  background-color: var(--ivory-bg);
+  min-height: calc(100vh - 124px);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.orbit2-main-stage {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  position: relative;
+  min-height: 620px;
+}
+
+/* Left Institutional Navy Sanctuary */
+.orbit2-left-pane {
+  background-color: var(--navy-primary);
+  color: #FAF7F2;
+  padding: 3.5rem 4rem 2.5rem 4.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  z-index: 5;
+}
+
+.orbit2-heritage-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--gold-accent);
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.orbit2-title-large {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 4.4vw, 5rem);
+  line-height: 0.98;
+  font-weight: 500;
+  color: #FAF7F2;
+  letter-spacing: -0.015em;
+  margin-bottom: 1.5rem;
+}
+
+.orbit2-title-large em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold-bright);
+}
+
+.orbit2-arabic-inscription {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  font-size: 1.35rem;
+  line-height: 1.6;
+  color: var(--gold-restrained);
+  margin-bottom: 1.5rem;
+}
+
+.orbit2-body {
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.88);
+  max-width: 560px;
+  margin-bottom: 1.75rem;
+}
+
+/* Authentic Multidisciplinary Taxonomy (No invented claims) */
+.orbit2-taxonomy-block {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding-top: 1.25rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem 1.5rem;
+}
+
+.orbit2-tax-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.84rem;
+  color: rgba(250, 247, 242, 0.9);
+}
+
+.orbit2-tax-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--gold-accent);
+  flex-shrink: 0;
+}
+
+.orbit2-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+/* Right Photographic Domain with Authentic Crescent Boundary */
+.orbit2-right-pane {
+  position: relative;
+  background-color: var(--navy-deep);
+  overflow: hidden;
+}
+
+.orbit2-photo-img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  object-position: 50% 25%;
+  filter: saturate(1.06) contrast(1.03);
+}
+
+/* Structural Crescent & Orbit SVG Overlay */
+.orbit2-eclipse-crescent-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Watermark in Visual Domain */
+.orbit2-watermark {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2.5rem;
+  background: rgba(14, 18, 54, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  padding: 0.85rem 1.4rem;
+  border-radius: 4px;
+  color: #FAF7F2;
+  backdrop-filter: blur(8px);
+  z-index: 15;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Dense Bottom Rail */
+.orbit2-bottom-rail {
+  background-color: #0E1236;
+  color: #FAF7F2;
+  padding: 1.25rem 3.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  position: relative;
+  z-index: 20;
+}
+
+.orbit2-rail-items {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+}
+
+.orbit2-rail-cell {
+  font-size: 0.82rem;
+  color: rgba(250, 247, 242, 0.85);
+  letter-spacing: 0.02em;
+}
+
+.orbit2-rail-cell strong {
+  color: var(--gold-accent);
+  margin-right: 0.35rem;
+}
+
+
+/* ==========================================================================
+   VARIATION 03: « L’AXE ORBITAL TRAVERSANT » (Transverse Orbit & Precision)
+   ========================================================================== */
+.var-orbit-3-wrapper {
+  background-color: var(--ivory-bg);
+  min-height: calc(100vh - 124px);
+  display: flex;
+  flex-direction: column;
+}
+
+.orbit3-top-editorial {
+  max-width: 1540px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2.5rem 3rem 1.5rem;
+  position: relative;
+  z-index: 5;
+}
+
+.orbit3-eyebrow-rail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(30, 34, 96, 0.12);
+  padding-bottom: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.orbit3-title-panoramic {
+  font-family: var(--font-serif);
+  font-size: clamp(3.2rem, 5vw, 5.4rem);
+  line-height: 0.96;
+  font-weight: 500;
+  color: var(--navy-primary);
+  letter-spacing: -0.02em;
+  margin-bottom: 1.5rem;
+}
+
+/* Transverse Horizontal Golden Guideline */
+.orbit3-transverse-axis {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.orbit3-axis-line {
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--gold-accent) 0%, rgba(212, 175, 55, 0.6) 70%, transparent 100%);
+}
+
+.orbit3-main-stage {
+  max-width: 1540px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 3rem;
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 3rem;
+  align-items: stretch;
+  margin-bottom: 2rem;
+}
+
+.orbit3-left-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(30, 34, 96, 0.1);
+  padding: 2.75rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(30, 34, 96, 0.04);
+}
+
+.orbit3-stage-photo-box {
+  position: relative;
+  min-height: 460px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(30, 34, 96, 0.12);
+  background: var(--navy-deep);
+}
+
+.orbit3-stage-photo {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: saturate(1.05) contrast(1.03);
+}
+
+.orbit3-photo-scrim {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(16, 19, 56, 0.85) 0%, rgba(16, 19, 56, 0.25) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+.orbit3-orbital-canvas-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.orbit3-photo-caption {
+  position: absolute;
+  bottom: 2rem;
+  left: 2.5rem;
+  right: 2.5rem;
+  z-index: 15;
+  color: #FAF7F2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+/* Bottom 4-Pillars Rail */
+.orbit3-bottom-strip {
+  border-top: 1px solid rgba(30, 34, 96, 0.1);
+  background: var(--ivory-warm);
+  padding: 1.25rem 3rem;
+}
+
+.orbit3-strip-inner {
+  max-width: 1540px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.orbit3-cell-num {
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--gold-accent);
+  letter-spacing: 0.1em;
+}
+
+.orbit3-cell-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--navy-primary);
+}
+
+/* ==========================================================================
+   BOTTOM CRITIQUE DRAWER
+   ========================================================================== */
+.concept-critique-footer {
+  background-color: #FAF7F2;
+  border-top: 1px solid rgba(30, 34, 96, 0.12);
+  padding: 2rem 2.5rem;
+  position: relative;
+  z-index: 100;
+}
+
+.critique-container {
+  max-width: 1540px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.critique-sidebar h4 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--navy-primary);
+  margin-bottom: 0.35rem;
+}
+
+.critique-sidebar p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.critique-card {
+  display: none;
+  background: #FFFFFF;
+  border: 1px solid rgba(30, 34, 96, 0.08);
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 4px 20px rgba(30, 34, 96, 0.04);
+}
+
+.critique-card.is-active {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.critique-block h5 {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gold-restrained);
+  margin-bottom: 0.45rem;
+}
+
+.critique-block p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+.critique-block strong {
+  color: var(--navy-primary);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .var-orbit-1-wrapper { grid-template-columns: 1fr; }
+  .orbit2-main-stage { grid-template-columns: 1fr; }
+  .orbit3-main-stage { grid-template-columns: 1fr; }
+  .orbit3-strip-inner { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .critique-container { grid-template-columns: 1fr; }
+  .critique-card.is-active { grid-template-columns: 1fr; }
+  .orbit1-left-domain { padding: 2.5rem 2rem; }
+  .orbit1-floating-monolith { position: static; width: 100%; margin: 2rem; }
+}
+
+
+/* ==========================================================================
+   PHASE 02.5: COMPACT SECTIONS (IDENTITY, POLES, CONTINUOUS PRESENCE)
+   ========================================================================== */
+
+/* Hero Variation 02 Rebalancing */
+.orbit2-left-pane.is-simplified {
+  padding: 5rem 4.5rem 4rem 5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.85rem;
+}
+
+.orbit2-eyebrow-compact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  color: var(--gold-accent);
+  text-transform: uppercase;
+}
+
+.orbit2-arabic-compact {
+  font-family: var(--font-arabic);
+  direction: rtl;
+  font-size: 1.55rem;
+  line-height: 1.5;
+  color: var(--gold-bright);
+}
+
+.orbit2-supporting-line {
+  font-size: 1.18rem;
+  font-weight: 500;
+  color: rgba(250, 247, 242, 0.88);
+  letter-spacing: 0.02em;
+  margin-top: -0.5rem;
+}
+
+.orbit2-ctas-compact {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* SECTION 02: L'IDENTITÉ DE NEDJMA (Institutional Heritage) */
+.section-identity {
+  background-color: var(--ivory-bg);
+  border-top: 1px solid rgba(30, 34, 96, 0.1);
+  padding: 5.5rem 2.5rem;
+  position: relative;
+}
+
+.identity-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.identity-header-band {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(30, 34, 96, 0.12);
+  padding-bottom: 1rem;
+  margin-bottom: 3.5rem;
+}
+
+.identity-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  color: var(--gold-restrained);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.identity-location {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--navy-primary);
+  text-transform: uppercase;
+}
+
+.identity-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 4.5rem;
+  align-items: start;
+}
+
+.identity-quote-col h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 3.2vw, 3.4rem);
+  line-height: 1.08;
+  color: var(--navy-primary);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin-bottom: 1.5rem;
+}
+
+.identity-quote-col h2 em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--navy-primary);
+}
+
+.identity-lead-quote {
+  font-size: 1.12rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.identity-text-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.identity-paragraph {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-dark);
+}
+
+.identity-features-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  border-top: 1px solid rgba(30, 34, 96, 0.1);
+  padding-top: 2rem;
+  margin-top: 1rem;
+}
+
+.identity-feat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.identity-feat-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+}
+
+.identity-feat-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* SECTION 03: NOS PÔLES MÉDICAUX (Architectural Bands) */
+.section-poles {
+  background-color: var(--navy-primary);
+  color: #FAF7F2;
+  padding: 5.5rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-poles::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold-accent), transparent);
+}
+
+.poles-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.poles-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding-bottom: 1.5rem;
+}
+
+.poles-header h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 3.2vw, 3.4rem);
+  color: #FAF7F2;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  margin-top: 0.5rem;
+}
+
+.poles-header p {
+  max-width: 460px;
+  font-size: 0.95rem;
+  color: rgba(250, 247, 242, 0.78);
+  line-height: 1.6;
+}
+
+.poles-architectural-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pole-row {
+  display: grid;
+  grid-template-columns: 100px 320px 1fr 200px;
+  align-items: center;
+  padding: 2.2rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  transition: var(--transition-smooth);
+}
+
+.pole-row:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.pole-index {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--gold-accent);
+  font-weight: 700;
+}
+
+.pole-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #FAF7F2;
+  padding-right: 1.5rem;
+}
+
+.pole-description {
+  font-size: 0.94rem;
+  color: rgba(250, 247, 242, 0.82);
+  line-height: 1.6;
+  padding-right: 2rem;
+}
+
+.pole-action {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-pole-action {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold-bright);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.btn-pole-action:hover {
+  color: #FFFFFF;
+}
+
+/* SECTION 04: UNE PRÉSENCE MÉDICALE CONTINUE */
+.section-presence {
+  background-color: var(--ivory-warm);
+  border-top: 1px solid rgba(30, 34, 96, 0.1);
+  padding: 5.5rem 2.5rem;
+  position: relative;
+}
+
+.presence-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.presence-monolith-box {
+  background: #FFFFFF;
+  border: 1px solid rgba(30, 34, 96, 0.12);
+  box-shadow: 0 20px 50px rgba(30, 34, 96, 0.06);
+  padding: 3.5rem 4rem;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 4rem;
+  align-items: center;
+  border-left: 4px solid var(--gold-accent);
+}
+
+.presence-content h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 3vw, 3rem);
+  color: var(--navy-primary);
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+  line-height: 1.1;
+}
+
+.presence-content p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.presence-contacts-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background-color: var(--ivory-bg);
+  border: 1px solid rgba(30, 34, 96, 0.1);
+  padding: 2.2rem;
+  border-radius: 6px;
+}
+
+.presence-contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(30, 34, 96, 0.08);
+}
+
+.presence-contact-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.contact-label {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.contact-value {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--navy-primary);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.contact-value.highlight-gold {
+  color: #B8860B;
+}
+
+/* MINIMAL SITE FOOTER */
+.site-footer {
+  background-color: var(--navy-deep);
+  color: #FAF7F2;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  padding: 3rem 2.5rem;
+}
+
+.footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-rights {
+  font-size: 0.82rem;
+  color: rgba(250, 247, 242, 0.7);
+}
+
+.footer-conventions {
+  font-size: 0.8rem;
+  color: var(--gold-accent);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1200px) {
+  .identity-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .presence-monolith-box { grid-template-columns: 1fr; gap: 2.5rem; padding: 2.5rem; }
+  .pole-row { grid-template-columns: 80px 1fr; gap: 1rem; }
+  .pole-description { grid-column: 2 / -1; }
+  .pole-action { grid-column: 2 / -1; justify-content: flex-start; }
+}
+
+@media (max-width: 900px) {
+  .orbit2-left-pane.is-simplified { padding: 3rem 2rem; }
+  .identity-features-list { grid-template-columns: 1fr; }
+}

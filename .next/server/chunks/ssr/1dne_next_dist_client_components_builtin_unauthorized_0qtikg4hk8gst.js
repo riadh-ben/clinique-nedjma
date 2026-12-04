@@ -1,0 +1,3 @@
+module.exports=[56019,(a,b,c)=>{"use strict";Object.defineProperty(c,"__esModule",{value:!0}),Object.defineProperty(c,"default",{enumerable:!0,get:function(){return f}});let d=a.r(60444),e=a.r(38776);function f(){return(0,d.jsx)(e.HTTPAccessErrorFallback,{status:401,message:"You're not authorized to access this page."})}("function"==typeof c.default||"object"==typeof c.default&&null!==c.default)&&void 0===c.default.__esModule&&(Object.defineProperty(c.default,"__esModule",{value:!0}),Object.assign(c.default,c),b.exports=c.default)},12309,function(a){a.n(a.i(56019))}];
+
+//# sourceMappingURL=1dne_next_dist_client_components_builtin_unauthorized_0qtikg4hk8gst.js.map

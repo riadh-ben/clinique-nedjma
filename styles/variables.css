@@ -1,0 +1,57 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #1E2260;           /* Deep Midnight Blue - crescent moon */
+  --color-primary-rgb: 30, 34, 96;
+  --color-accent: #FBB900;            /* Golden Yellow - star & wordmark */
+  --color-accent-rgb: 251, 185, 0;
+  --color-accent-hover: #E0A500;      /* Darker Golden Yellow */
+  --color-emergency: #D90429;         /* Urgent Care / 24/7 Red */
+  --color-emergency-rgb: 217, 4, 41;
+  --color-emergency-hover: #B80323;
+
+  /* Neutrals & Surfaces */
+  --color-bg-main: #FFFFFF;           /* White Background */
+  --color-bg-subtle: #F8FAFC;         /* Light Slate Tint */
+  --color-bg-card: #FFFFFF;
+  --color-bg-overlay: rgba(30, 34, 96, 0.7);
+
+  /* Typography Colors */
+  --color-text-main: #1A202C;         /* Dark Neutral */
+  --color-text-muted: #64748B;        /* Slate Neutral */
+  --color-text-heading: #1E2260;      /* Deep Midnight Blue */
+  --color-text-on-accent: #1E2260;    /* High contrast dark blue on yellow CTA */
+  --color-text-white: #FFFFFF;
+
+  /* Borders & Dividers */
+  --color-border: #E2E8F0;
+  --color-border-hover: #CBD5E1;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-card: 12px;                /* Standard Card Radius: 12px */
+  --radius-lg: 16px;
+  --radius-pill: 9999px;              /* Pill Radius: 9999px */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(30, 34, 96, 0.06), 0 1px 2px rgba(30, 34, 96, 0.04);
+  --shadow-md: 0 4px 6px -1px rgba(30, 34, 96, 0.08), 0 2px 4px -2px rgba(30, 34, 96, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(30, 34, 96, 0.08), 0 4px 6px -4px rgba(30, 34, 96, 0.04);
+  --shadow-xl: 0 20px 25px -5px rgba(30, 34, 96, 0.1), 0 8px 10px -6px rgba(30, 34, 96, 0.05);
+  --shadow-accent: 0 4px 14px rgba(251, 185, 0, 0.35);
+  --shadow-emergency: 0 4px 14px rgba(217, 4, 41, 0.35);
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic: 'Tajawal', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 350ms ease;
+
+  /* Container */
+  --max-width: 1240px;
+}
+
